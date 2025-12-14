@@ -1,0 +1,128 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* COLOURS */
+:root {
+    --dark: #6C2239;
+    --light: #FEAEAD;
+    --accent: #F25315;
+}
+
+
+
+/* BODY */
+body {
+    background: var(--dark);
+    font-family: "Courier New", monospace;
+    color: var(--dark);
+    min-height: 100vh;
+}
+
+/* MAIN LAYOUT */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+/* LOGO */
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 260px;
+    max-width: 80vw;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--dark);
+}
+
+/* RETRO WINDOW */
+.window {
+    width: 360px;
+    max-width: 90vw;
+    background: var(--light);
+    border: 3px solid var(--dark);
+    box-shadow: 8px 8px 0 var(--accent);
+}
+
+/* WINDOW HEADER */
+.window-header {
+    background: var(--accent);
+    color: #fff;
+    padding: 8px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.window-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.window-buttons span {
+    width: 12px;
+    height: 12px;
+    background: var(--light);
+    border: 1px solid var(--dark);
+}
+
+/* WINDOW CONTENT */
+.window-content {
+    padding: 20px;
+    font-size: 15px;
+}
+
+.window-content p {
+    margin-bottom: 12px;
+}
+
+/* BUTTONS */
+.window-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    padding: 8px 14px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid var(--dark);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn.secondary {
+    background: var(--light);
+    color: var(--dark);
+}
+
+/* HOVER */
+.btn:hover {
+    filter: brightness(0.9);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .logo {
+        width: 200px;
+    }
+
+    .window {
+        box-shadow: 6px 6px 0 var(--accent);
+    }
+}
